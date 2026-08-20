@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --spacing-mContainer: 1320px; 
+}
+
+@theme {
+  --font-poppins: "poppins", sans-serif; 
+}
+@theme {
+  --color-regal-blue: #243c5a; 
+}
